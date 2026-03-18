@@ -1,6 +1,6 @@
 # Shortify — URL Shortener
 
-A full-stack URL shortener built with the MERN stack. Convert long URLs into clean, shareable short links with QR code generation and click tracking.
+A full-stack URL shortener built with the MERN stack. Convert long URLs into clean, shareable short links with QR code generation.
 
 ## Live Demo
 🔗 [shortify-frontend-rufw.onrender.com](https://shortify-frontend-rufw.onrender.com)
@@ -8,10 +8,7 @@ A full-stack URL shortener built with the MERN stack. Convert long URLs into cle
 ## Features
 - 🔗 Shorten any long URL instantly
 - 📋 One-click copy to clipboard
-- 📊 Click tracking counter
 - 📷 QR code generation & download
-- 🕓 Recent links history
-- 🔀 Custom slug support
 - 📱 Fully responsive UI
 
 ## Tech Stack
